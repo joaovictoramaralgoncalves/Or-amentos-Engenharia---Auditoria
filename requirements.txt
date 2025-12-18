@@ -1,0 +1,7 @@
+pandas>=1.5.0
+openpyxl>=3.0.0
+xlrd>=2.0.0
+# Opcional: para barra de progresso melhorada (instale com: pip install tqdm)
+# O script funciona sem tqdm, mas a barra de progresso fica mais simples
+tqdm>=4.64.0
+
